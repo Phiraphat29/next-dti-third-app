@@ -9,7 +9,7 @@ export default function HomePage() {
         <h1 className="text-3xl text-center text-blue-600 font-bold">
           Money Share Calculator
         </h1>
-        <h3 className="text-center text-blue-600 font-bold mt-4">
+        <h3 className="text-center text-blue-600 font-bold mt-4 ">
           คำนวณเงินที่จะหารกัน
         </h3>
         <Image
